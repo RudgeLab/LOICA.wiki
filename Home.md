@@ -13,6 +13,15 @@ Welcome to the LOICA wiki!
 <code>
 $ conda create -n loica python=3
 $ conda activate loica
+$ pip install loica
+</code>
+</pre>
+
+#### Installation for developers
+<pre>
+<code>
+$ conda create -n loica python=3
+$ conda activate loica
 $ git clone https://github.com/RudgeLab/LOICA.git
 $ cd loica
 $ pip install -e .
