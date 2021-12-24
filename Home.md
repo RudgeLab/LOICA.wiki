@@ -3,10 +3,10 @@ Welcome to the LOICA wiki!
 ### LOICA's python package installation
 
 #### Install requirements: 
-- Git
 - Environment manager of your preference
 - python >= 3.8
 - pyFlapjack: For instructions on how to install this package, visit the [pyFlapjack's intallation instructions](https://github.com/RudgeLab/pyFlapjack/wiki/Installation). You will need a Flapjack account to run part of the examples, if you don't have one please register [Here](http://flapjack.rudge-lab.org/authentication?initialTab=signup).
+- Git (for developers)
 
 #### Installation
 <pre>
